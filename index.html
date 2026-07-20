@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Consulta Médica</title>
+    <!-- Adicionando a biblioteca jsPDF via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agendamento de Consultas</h1>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>Nova Consulta</h2>
+            <form id="appointment-form">
+                <div class="form-group">
+                    <label for="patient-name">Nome do Paciente:</label>
+                    <input type="text" id="patient-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="doctor-name">Médico:</label>
+                    <input type="text" id="doctor-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-date">Data da Consulta:</label>
+                    <input type="date" id="appointment-date" required>
+                </div>
+                <div class="form-group">
+                    <label for="specialty">Especialidade:</label>
+                    <select id="specialty" required>
+                        <option value="">Selecione...</option>
+                        <option value="Cardiologia">Cardiologia</option>
+                        <option value="Dermatologia">Dermatologia</option>
+                        <option value="Ortopedia">Ortopedia</option>
+                        <option value="Pediatria">Pediatria</option>
+                    </select>
+                </div>
+                <button type="submit">Agendar</button>
+            </form>
+        </section>
+
+        <section class="list-container">
+            <h2>Consultas Agendadas</h2>
+            <ul id="appointments-list">
+                <!-- As consultas serão inseridas aqui pelo JavaScript -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

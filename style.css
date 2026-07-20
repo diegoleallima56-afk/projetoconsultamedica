@@ -1,0 +1,123 @@
+/* style.css */
+
+/* Estilos gerais para o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilo do cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0056b3;
+}
+
+/* Container principal que usa Flexbox para organizar as seções */
+main {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* Espaço entre o formulário e a lista */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a linha de baixo em telas menores */
+}
+
+/* Estilo para os containers do formulário e da lista */
+.form-container, .list-container {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Grupo de formulário (label + input) */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Estilo para os campos de entrada e seleção */
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que o padding não afete a largura total */
+}
+
+/* Estilo do botão de agendamento */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Estilo da lista de agendamentos */
+#appointments-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilo de cada item (li) na lista de agendamentos */
+#appointments-list li {
+    background-color: #e9f5ff;
+    border-left: 5px solid #007bff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    position: relative; /* Necessário para posicionar o botão de PDF dentro do item */
+}
+
+/* Estilo para o texto dentro de cada item da lista */
+#appointments-list li span {
+    display: block;
+    margin-top: 5px;
+    color: #555;
+}
+
+/* Estilo para o botão de gerar PDF */
+.pdf-button {
+    position: absolute; /* Posição absoluta em relação ao pai (li) */
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background-color: #dc3545; /* Cor vermelha para se destacar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.pdf-button:hover {
+    background-color: #c82333;
+}
